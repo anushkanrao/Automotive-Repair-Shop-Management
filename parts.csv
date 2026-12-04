@@ -1,0 +1,21 @@
+id,part_no,catalogue,name,unit_price
+1,PT-2022,price_list,Oil filter,9.50
+2,PT-6341,price_list,"Engine oil, 5 litres",34.00
+3,PT-7273,price_list,Air filter,14.20
+4,PT-5138,price_list,Pollen filter,12.80
+5,PT-8587,price_list,Spark plug set,28.00
+6,PT-0544,price_list,Front brake pads,46.00
+7,PT-5434,price_list,Rear brake pads,39.00
+8,PT-0920,price_list,"Brake disc, front pair",96.00
+9,PT-3210,price_list,"Brake fluid, 1 litre",11.50
+10,PT-3964,price_list,Wiper blade pair,18.40
+11,PT-0865,price_list,12 V battery,112.00
+12,PT-9155,price_list,Alternator belt,24.60
+13,PT-1327,price_list,Timing belt kit,138.00
+14,PT-1440,price_list,"Coolant, 2 litres",15.90
+15,PT-2996,price_list,Thermostat,21.30
+16,PT-2003,price_list,Front shock absorber,84.00
+17,PT-8566,price_list,Wheel bearing,52.00
+18,PT-8999,price_list,"Tyre, mid-range",88.00
+19,PT-5012,price_list,Headlight bulb pair,16.70
+20,PT-8685,price_list,Clutch kit,244.00
